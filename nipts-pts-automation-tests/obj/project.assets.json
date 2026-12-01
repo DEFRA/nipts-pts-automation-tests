@@ -1355,7 +1355,7 @@
           "buildTransitive/Selenium.WebDriver.targets": {}
         }
       },
-      "Selenium.WebDriver.ChromeDriver/149.0.7827.5500": {
+      "Selenium.WebDriver.ChromeDriver/158.0.8127.3600": {
         "type": "package",
         "build": {
           "build/Selenium.WebDriver.ChromeDriver.targets": {}
@@ -3788,10 +3788,10 @@
         "selenium.webdriver.nuspec"
       ]
     },
-    "Selenium.WebDriver.ChromeDriver/149.0.7827.5500": {
-      "sha512": "UVFqaEIi5vrqMenGRoS8cxmU++6p/wmBI5YGdVTHr2RMwpzbo1E5hQr88J7Mpbmq+BXA802XNVRvwC4JQdiF7w==",
+    "Selenium.WebDriver.ChromeDriver/158.0.8127.3600": {
+      "sha512": "ygZE+FBBnhxceETYgat59CvJaToUtKsbassWo5Ygb0EsfkbwyA6WD0tOW+MpZuCaDywjaZzTJhJCHRyfVLo+DQ==",
       "type": "package",
-      "path": "selenium.webdriver.chromedriver/149.0.7827.5500",
+      "path": "selenium.webdriver.chromedriver/158.0.8127.3600",
       "files": [
         ".nupkg.metadata",
         ".signature.p7s",
@@ -3808,7 +3808,7 @@
         "driver/win32/LICENSE.chromedriver",
         "driver/win32/chromedriver.exe",
         "nupkg-icon.png",
-        "selenium.webdriver.chromedriver.149.0.7827.5500.nupkg.sha512",
+        "selenium.webdriver.chromedriver.158.0.8127.3600.nupkg.sha512",
         "selenium.webdriver.chromedriver.nuspec"
       ]
     },
@@ -4534,7 +4534,7 @@
       "Reqnroll.ExternalData >= 2.4.1",
       "Reqnroll.NUnit >= 2.4.1",
       "Reqnroll.SpecFlowCompatibility >= 2.4.1",
-      "Selenium.WebDriver.ChromeDriver >= 149.0.7827.5500",
+      "Selenium.WebDriver.ChromeDriver >= 158.0.8127.3600",
       "System.Data.SqlClient >= 4.8.6",
       "nipts-pts-API-tests >= 1.0.0"
     ]
@@ -4659,7 +4659,7 @@
           },
           "Selenium.WebDriver.ChromeDriver": {
             "target": "Package",
-            "version": "[149.0.7827.5500, )"
+            "version": "[158.0.8127.3600, )"
           },
           "System.Data.SqlClient": {
             "target": "Package",
@@ -4682,7 +4682,7 @@
             "privateAssets": "all"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.111/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.115/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
